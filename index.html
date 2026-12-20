@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compilator — desktop video compiler and YouTube uploader</title>
+<meta name="description" content="Compilator is a personal desktop application that assembles video compilations from the owner's clips and uploads them to the owner's own YouTube channels.">
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #1f2328; background: #fff; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 22px; }
+  .muted { color: #59636e; }
+  nav { margin-bottom: 32px; font-size: 15px; }
+  nav a { margin-right: 16px; }
+  a { color: #0969da; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #d1d9e0; font-size: 14px; color: #59636e; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+<h1>Compilator</h1>
+<p class="muted">A personal desktop application for Windows.</p>
+
+<p>Compilator assembles video compilations from clips stored on the owner's computer and uploads the finished videos to the owner's own YouTube channels through the official YouTube Data API.</p>
+
+<h2>What the app does</h2>
+<ul>
+  <li>Builds compilation videos from local clips with FFmpeg, on the user's own computer.</li>
+  <li>Uploads finished videos to YouTube channels that the user has connected, sets their title, description, tags and thumbnail, and schedules their publication time.</li>
+  <li>Reads public statistics of the user's own videos (view counts, upload and processing status) to show how each channel is doing.</li>
+  <li>Optionally sends status notifications to a Telegram chat that the user sets up for themselves.</li>
+</ul>
+
+<h2>Google account access</h2>
+<p>When the user connects a channel, Google asks for consent to two permissions: uploading videos (<code>youtube.upload</code>) and viewing the YouTube account (<code>youtube.readonly</code>). The app uses them only for the features listed above. Access can be revoked at any time on the <a href="https://myaccount.google.com/permissions">Google Account permissions page</a>.</p>
+
+<p>How Google user data is handled is described in the <a href="privacy.html">Privacy Policy</a>. Use of the app is subject to the <a href="terms.html">Terms of Service</a>, the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>Who it is for</h2>
+<p>Compilator is a private tool used by its developer to manage their own channels. It is not sold or offered as a public service.</p>
+
+<footer>Compilator · Contact: <a href="mailto:akahishorts@gmail.com">akahishorts@gmail.com</a></footer>
+</main>
+</body>
+</html>
